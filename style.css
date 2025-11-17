@@ -1,0 +1,99 @@
+/* Font & Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background: #f4f6f9;
+    padding: 30px;
+    
+    
+}
+
+/* Judul */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Tombol Tambah */
+a[href="tambah.php"] {
+    display: inline-block;
+    background: #3498db;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+a[href="tambah.php"]:hover {
+    background: #2980b9;
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+th {
+    background: #2c3e50;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Hover row */
+tr:hover td {
+    background: #f1f7ff;
+}
+
+/* Tombol edit & hapus */
+td a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+td a[href*="edit"] {
+    color: #27ae60;
+}
+
+td a[href*="edit"]:hover {
+    color: #1e874b;
+}
+
+td a[href*="hapus"] {
+    color: #e74c3c;
+}
+
+td a[href*="hapus"]:hover {
+    color: #c0392b;
+}
+
+/* Responsive (HP mode) */
+a(max-width: 700px) {
+    table, tr, td, th {
+        font-size: 13px;
+    }
+
+    a[href="tambah.php"] {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+}
